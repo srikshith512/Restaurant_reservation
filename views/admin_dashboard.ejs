@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+</head>
+<body>
+  <h1>Reservations</h1>
+  <% if (reservations && reservations.length > 0) { %>
+    <ul>
+      <% reservations.forEach(r => { %>
+        <li><%= r.name %> - <%= r.date %> at <%= r.time %> for <%= r.guests %> guests</li>
+      <% }) %>
+    </ul>
+  <% } else { %>
+    <p>No reservations found.</p>
+  <% } %>
+</body>
+</html>
